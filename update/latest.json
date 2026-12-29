@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.8.7",
-  "changelog": "工作台新增病人搜索：支持床号、姓名、诊断与姓名拼音首字母；搜索入口在右下角新增按钮上方；结果带分组标签；在管与已出院均可搜",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/faettt/rehab-workbench-updates@main/apk/RehabWorkbench-v1.8.7-release.apk"
+  "versionCode": 20,
+  "versionName": "1.8.8",
+  "changelog": "康复项目支持多选与自定义，今日已做可按项目分别勾选，卡片浅绿进度按完成比例显示；工作台卡片右侧紧凑排列项目勾选，1~4项单列、超过4项自动第二列，卡片统一高度并收紧顶部留白；全应用超椭圆圆角，底部Tab栏更紧凑",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/faettt/rehab-workbench-updates@main/apk/RehabWorkbench-v1.8.8-release.apk"
 }
