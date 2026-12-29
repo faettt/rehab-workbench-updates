@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.8.8",
-  "changelog": "康复项目支持多选与自定义，今日已做可按项目分别勾选，卡片浅绿进度按完成比例显示；工作台卡片右侧紧凑排列项目勾选，1~4项单列、超过4项自动第二列，卡片统一高度并收紧顶部留白；全应用超椭圆圆角，底部Tab栏更紧凑",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/faettt/rehab-workbench-updates@main/apk/RehabWorkbench-v1.8.8-release.apk"
+  "versionCode": 21,
+  "versionName": "1.8.9",
+  "changelog": "编辑资料页全新打磨：首屏看全全部字段与保存，分组/性别改为标签，年龄与诊断并排，头尾固定，校验错误自动滚到可见位置；设置页新增「界面主题」，默认保留经典原配色，可切换青白薄荷主题，两套主题均适配深色模式；应用图标升级为超椭圆圆角和新版心电线；工作台卡片进一步收紧、项目勾选重排，底部 Tab 选中胶囊统一；设置页倒计时默认收起，修复搜索展开态系统返回无效。",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/faettt/rehab-workbench-updates@main/apk/RehabWorkbench-v1.8.9-release.apk"
 }
