@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.8.9",
-  "changelog": "编辑资料页全新打磨：首屏看全全部字段与保存，分组/性别改为标签，年龄与诊断并排，头尾固定，校验错误自动滚到可见位置；设置页新增「界面主题」，默认保留经典原配色，可切换青白薄荷主题，两套主题均适配深色模式；应用图标升级为超椭圆圆角和新版心电线；工作台卡片进一步收紧、项目勾选重排，底部 Tab 选中胶囊统一；设置页倒计时默认收起，修复搜索展开态系统返回无效。",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/faettt/rehab-workbench-updates@main/apk/RehabWorkbench-v1.8.9-release.apk"
+  "versionCode": 22,
+  "versionName": "1.9.0",
+  "changelog": "新增「出院记录」：统计页累计出院人数可查看全部既往记录，按出院日期从近到远分组，支持姓名、床号、诊断、项目、备注与拼音搜索，以及日历按日筛选和日期时间轴快速定位；本次同时优化性能：首次搜索不再卡顿，工作台与出院记录滑动更流畅，启动更快，勾选操作更轻快，原有数据自动保留。",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/faettt/rehab-workbench-updates@main/apk/RehabWorkbench-v1.9.0-release.apk"
 }
