@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.9.0",
-  "changelog": "新增「出院记录」：统计页累计出院人数可查看全部既往记录，按出院日期从近到远分组，支持姓名、床号、诊断、项目、备注与拼音搜索，以及日历按日筛选和日期时间轴快速定位；本次同时优化性能：首次搜索不再卡顿，工作台与出院记录滑动更流畅，启动更快，勾选操作更轻快，原有数据自动保留。",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/faettt/rehab-workbench-updates@main/apk/RehabWorkbench-v1.9.0-release.apk"
+  "versionCode": 23,
+  "versionName": "1.9.1",
+  "changelog": "设置页全新改版：沿用编辑资料页布局，主题胶囊与默认收起的倒计时分区，分组支持拖拽排序与管理菜单，备份主卡焕新；工作台病人卡片去掉底部阴影，保留 26dp 超椭圆圆角，界面更干净清爽。",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/faettt/rehab-workbench-updates@main/apk/RehabWorkbench-v1.9.1-release.apk"
 }
